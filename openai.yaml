@@ -1,0 +1,7 @@
+interface:
+  display_name: "HR Auto Review"
+  short_description: "Automate HR attachment review"
+  default_prompt: "Use $hr-auto-review to batch-review HR materials from an employee ID table and an authorized Lark query page."
+
+policy:
+  allow_implicit_invocation: true
